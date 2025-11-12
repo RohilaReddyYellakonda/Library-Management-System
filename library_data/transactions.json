@@ -1,0 +1,9 @@
+{
+    "TXN1": {
+        "member_id": "MEM001",
+        "isbn": "ISBN001",
+        "borrow_date": "2025-11-12",
+        "due_date": "2025-11-19",
+        "returned": true
+    }
+}

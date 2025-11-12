@@ -1,0 +1,16 @@
+{
+    "ISBN001": {
+        "title": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "isbn": "ISBN001",
+        "genre": "Programming",
+        "quantity": 3
+    },
+    "ISBN002": {
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "isbn": "ISBN002",
+        "genre": "Programming",
+        "quantity": 2
+    }
+}
